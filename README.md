@@ -74,3 +74,4 @@ MIDI mappings moved to `%APPDATA%\Arturia\Efx Motions\Mappings` as part of the s
 Arturia and Efx Motions are trademarks of Arturia. Windows is a trademark of Microsoft Corporation. Version numbers, release dates, and feature details in this document refer to the plugin build distributed for Windows 10 and 11 and may differ from other platforms.
 
 <!-- m:fa4ce023a1 -->
+
